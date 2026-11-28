@@ -1,0 +1,4 @@
+gap_bucket,sort_order,transactions,fraud,fraud_rate_pct
+0-1s,1,260274,391,0.15
+2-5s,2,22544,82,0.364
+6s+,3,1988,19,0.956

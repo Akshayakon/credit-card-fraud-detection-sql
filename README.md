@@ -24,6 +24,19 @@ All SQL is in [`sql/fraud_detection.sql`](sql/fraud_detection.sql).
 | Time of day | Hour 2 of the 48-hour window has the highest fraud rate: **1.7%** (57 of 3,328). |
 | Indexing | A partial index on fraud rows cut a filtered query from 46 ms to 0.08 ms (**~590x**). Plan changed from `SCAN` to `SEARCH ... COVERING INDEX`. |
 
+## Charts
+
+Generate with `pip install matplotlib` then `python run.py && python charts.py` (writes to `charts/`).
+
+![V14 distribution](charts/1_v14_distribution.png)
+![Rule performance](charts/2_rule_performance.png)
+![Fraud rate by gap](charts/3_fraud_rate_by_gap.png)
+![Fraud rate by hour](charts/4_fraud_rate_by_hour.png)
+
+### Power BI
+
+Prefer a dashboard? Run `python export_powerbi.py` to export result CSVs into `powerbi/`, then follow the beginner-friendly [Power BI guide](POWERBI_GUIDE.md).
+
 ## Limitations
 
 - No card ID in the data, so LAG/LEAD compares adjacent transactions in time, not the same cardholder's history.

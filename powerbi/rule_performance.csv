@@ -1,0 +1,5 @@
+rule,flagged,fraud_caught,precision_pct,recall_pct
+V14 |z|>3,3380,411,12.16,83.54
+V17 |z|>3,2515,369,14.67,75.0
+Small then large (LAG),9116,19,0.21,3.86
+Amount spike,8398,37,0.44,7.52
